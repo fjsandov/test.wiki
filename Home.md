@@ -1,3 +1,3 @@
 Welcome to the test wiki!
 
-[Click me](https://cupcake.test-app.link/uTXwFC3H7V)
+[Click me DEMO](https://cupcake.test-app.link/Q9FFDrPI7V)
