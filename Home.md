@@ -5,3 +5,5 @@ Welcome to the test wiki!
 [Sally shareable link](https://cupcake.test-app.link/C5yvwvq37V)
 
 [android link v2](https://cupcake.test-app.link/gvlIlvNb8V)
+
+[Le MuSC.'s shareable link](https://cupcake.test-app.link/KSMXa5Vy9V)
