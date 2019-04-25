@@ -7,3 +7,5 @@ Welcome to the test wiki!
 [android link v2](https://cupcake.test-app.link/gvlIlvNb8V)
 
 [Le MuSC.'s shareable link](https://cupcake.test-app.link/KSMXa5Vy9V)
+
+[CF generated shareable link](https://cupcake.test-app.link/bqTkJxQUaW)
